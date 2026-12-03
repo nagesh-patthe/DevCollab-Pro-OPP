@@ -2,6 +2,9 @@
 
 ### Intelligent Developer Collaboration & Multi-Dimensional Code Assessment Platform (`C++17 OOP`)
 
+- **Live Web Showcase & Browser Preview (Optional UI):** https://nagesh-patthe.github.io/DevCollab-Pro-OPP/
+- **Standalone Windows Release (`v2.0.0`):** https://github.com/nagesh-patthe/DevCollab-Pro-OPP/releases/tag/v2.0.0
+
 > **Vishwakarma Institute of Technology (VIT), Pune**  
 > **Department of Computer Engineering**  
 > **Group SY06 | Guide: Dr. Sachin Jadhav**  

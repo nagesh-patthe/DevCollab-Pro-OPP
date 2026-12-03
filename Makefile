@@ -1,5 +1,6 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Iinclude
+LDFLAGS = $(if $(findstring Windows_NT,$(OS)),-static -static-libgcc -static-libstdc++,)
 
 CORE_SRCS = \
 	src/utils/AppException.cpp \
@@ -47,10 +48,10 @@ CORE_SRCS = \
 all: devcollab_pro devcollab_tests
 
 devcollab_pro: $(CORE_SRCS) src/main.cpp
-	$(CXX) $(CXXFLAGS) $(CORE_SRCS) src/main.cpp -o devcollab_pro
+	$(CXX) $(CXXFLAGS) $(CORE_SRCS) src/main.cpp -o devcollab_pro $(LDFLAGS)
 
 devcollab_tests: $(CORE_SRCS) tests/test_suite.cpp
-	$(CXX) $(CXXFLAGS) $(CORE_SRCS) tests/test_suite.cpp -o devcollab_tests
+	$(CXX) $(CXXFLAGS) $(CORE_SRCS) tests/test_suite.cpp -o devcollab_tests $(LDFLAGS)
 
 test: devcollab_tests
 	./devcollab_tests
