@@ -9,7 +9,7 @@
 
 > **Vishwakarma Institute of Technology (VIT), Pune**  
 > **Department of Computer Engineering**  
-> **Group SY06 | Guide: Dr. Yogesh Sharma**  
+> **Group SY06 | Guide: Dr. Sachin Jadhav**  
 > **Team Members:**  
 > • Shantanu Shokin Patil (Roll No. 04)  
 > • Jagdish Prakash Patole (Roll No. 10)  
