@@ -1,14 +1,25 @@
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-*.db
-*.sqlite3
-.env
-venv/
-.venv/
-node_modules/
-dist/
+# Build artifacts & binaries
+*.exe
+*.out
+*.o
+*.obj
+build/
+cmake-build-*/
+devcollab_pro
+devcollab_tests
+
+# Generated runtime data (keep directory structure)
+data/*.dat
+data/*.cfg
+data/*.bak
+data/codevault/
+data/backups/
+data/exports/
+data/test_sandbox*/
+
+# IDE & OS
+.vscode/
+*.suo
+*.user
 .DS_Store
 Thumbs.db
